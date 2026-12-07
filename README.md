@@ -1,4 +1,4 @@
-# Unmask (去伪存真)
+# Unmask (去伪存真) `v2.1.0`
 
 > **Original Author / 原创作者:** `9thpreacher`  
 > **Repository / 官方仓库:** https://github.com/9thpreacher/Unmask  
@@ -27,13 +27,23 @@
 
 ---
 
-## Output Protocol / 标准三段式输出协议
+## Output Protocol / 标准四段式输出协议
 
-Every audit strictly follows a deterministic three-stage pipeline without psychological guesswork or emotional filler:
+Every audit strictly follows a deterministic four-stage pipeline without psychological guesswork or emotional filler:
 
-1. **一、 脱水还原 (Dehydrated Logic)** — Core facts, triggers, substantive rule changes, missing metrics, and value/reading judgment.
-2. **二、 结构漏洞 (Structural Flaws)** — Syntactic positioning shifts, agent deletion, nominalization, and temporal/power asymmetry.
-3. **三、 逻辑漏洞 (Logical Fallacies)** — Exact sentence quotes, reasoning breakpoints, concept shifting, and one-line verdicts.
+1. **一、 核心提炼 (Core Dehydrated Facts)** — Core facts, triggers, substantive rule changes, missing metrics, and objective reading value judgment for books.
+2. **二、 作者意图反推 (Functional Author Intent)** — Speech acts, presupposition triggers (negation test), deontic obligation-permission asymmetry, and game-theoretic screening.
+3. **三、 结构拆解 (Structural Anatomy)** — Syntactic positioning shifts, agent deletion, nominalization, information-entropy padding, and negative space.
+4. **四、 逻辑拆解 (Logical Audit)** — Exact SVO sentence quotes, reasoning breakpoints, concept shifting, and one-line verdicts.
+
+---
+
+## Evolution & New Capabilities / 能力演进与新增介绍 (v2.1.0)
+
+- **语用预设反推 (Pragmatic Presupposition & Speech Acts)**：通过否定测试锁定未证前提，区分表面断言与实际指令/免责，彻底消除“画饼”“制造焦虑”等主观心理猜测。
+- **道义逻辑权责分析 (Deontic Logic Obligation-Permission Audit)**：精确识别文本中谁增加了刚性义务 $O(p)$、谁保留了单方面自由裁量权 $P(p)$，还原博弈筛选机制。
+- **书籍阅读价值判读 (Book Rigor & Reading Value)**：针对非虚构书籍与长文，强制输出核心论点骨架（≤3条）、论据硬度评级及“值得精读 / 建议略读 / 可以跳过”的客观依据。
+- **新闻与公文诉求还原 (News & Policy Claim Extraction)**：结合信息熵冗余度与负空间审计，剥离立场滤镜与名物化包装，定位缺失的分母、预算与执行主体。
 
 ---
 
