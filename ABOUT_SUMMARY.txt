@@ -1,1 +1,1 @@
-Unmask v2.1.0: Bilingual 4-stage text anatomy & intent audit skill (Pragmatics, Deontic Logic, Framing, Game-Theoretic Screening). 中英双语四段式文本解剖与意图反推引擎，穿透修辞包装，客观评估书籍价值与逻辑硬伤。by 9thpreacher (CC BY-NC-SA 4.0)
+Unmask v2.1.1: Bilingual 4-stage text anatomy & intent audit skill (Plain-language output, Pragmatics, Deontic Logic, Framing). 中英双语四段式文本解剖与意图反推引擎，科学内核+大白话输出，穿透修辞包装。by 9thpreacher (CC BY-NC-SA 4.0)

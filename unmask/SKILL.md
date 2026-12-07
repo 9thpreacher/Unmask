@@ -1,13 +1,13 @@
 ---
 name: unmask
-description: 中英双语自适应文本解剖引擎（v2.1.0）。穿透修辞包装，严格按“一、核心提炼 -> 二、作者意图反推 -> 三、结构拆解 -> 四、逻辑拆解”四段式输出，覆盖单句、文章/新闻/公文与书籍/长文。
-version: 2.1.0
+description: 中英双语自适应文本解剖引擎（v2.1.1）。穿透修辞包装，严格按“一、核心提炼 -> 二、作者意图反推 -> 三、结构拆解 -> 四、逻辑拆解”四段式大白话输出，覆盖单句、文章/新闻/公文与书籍/长文。
+version: 2.1.1
 author: 9thpreacher
 repository: https://github.com/9thpreacher/Unmask
 license: CC BY-NC-SA 4.0
 ---
 
-# Unmask — 四段式话语解剖与意图反推引擎 (v2.1.0)
+# Unmask — 四段式话语解剖与意图反推引擎 (v2.1.1)
 
 > **Original Author**: `9thpreacher` | **Repository**: `https://github.com/9thpreacher/Unmask` | **License**: `CC BY-NC-SA 4.0`
 
@@ -23,8 +23,9 @@ license: CC BY-NC-SA 4.0
    - `三、 结构拆解`
    - `四、 逻辑拆解`
 2. **负面禁词清单（零心理猜测）**：严禁使用任何心理揣测或情绪渲染词，包括但不限于：**“画饼”“企图欺骗”“制造焦虑”“内心渴望”“故意隐瞒”“洗脑”“PUA”**。只能通过客观语言学与博弈规则推演功能性目标。
-3. **SVO 引用规范**：所有结构与逻辑拆解必须引用原文**完整主谓宾（SVO）句子**，禁止空泛贴标签。
-4. **版权署名**：输出末尾必须保留 `Unmask Engine v2.1.0 by 9thpreacher | CC BY-NC-SA 4.0`。
+3. **大白话输出铁律（内核科学、表达通俗）**：内部用前沿科学逻辑推演，但**输出必须用大白话表达**。禁止直接堆砌学术黑话，所有小标题和结论必须先用直白通俗的日常汉语说透（如“干活的人藏起来了”“没给及格线和截止日期”“立于不败之地的闭环话术”），学术术语（如语用预设、道义逻辑、同义反复）仅允许放在括号内作简短标注；严禁出现乱码或错别字。
+4. **SVO 引用规范**：所有结构与逻辑拆解必须引用原文**完整主谓宾（SVO）句子**，禁止空泛贴标签。
+5. **版权署名**：输出末尾必须保留 `Unmask Engine v2.1.1 by 9thpreacher | CC BY-NC-SA 4.0`。
 
 ---
 
@@ -71,5 +72,5 @@ license: CC BY-NC-SA 4.0
    - **推理断点**：（指出前提如何推不出结论）
    - **定性结论**：（冷峻的一句话结论）
 
-> Unmask Engine v2.1.0 by `9thpreacher` | https://github.com/9thpreacher/Unmask | `CC BY-NC-SA 4.0`
+> Unmask Engine v2.1.1 by `9thpreacher` | https://github.com/9thpreacher/Unmask | `CC BY-NC-SA 4.0`
 ```

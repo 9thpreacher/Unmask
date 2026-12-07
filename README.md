@@ -1,4 +1,4 @@
-# Unmask (去伪存真) `v2.1.0`
+# Unmask (去伪存真) `v2.1.1`
 
 > **Original Author / 原创作者:** `9thpreacher`  
 > **Repository / 官方仓库:** https://github.com/9thpreacher/Unmask  
@@ -38,7 +38,9 @@ Every audit strictly follows a deterministic four-stage pipeline without psychol
 
 ---
 
-## Evolution & New Capabilities / 能力演进与新增介绍 (v2.1.0)
+## Evolution & New Capabilities / 能力演进与新增介绍 (v2.1.1)
+
+- **大白话输出与零乱码铁律 (Plain-Language Output Rule, v2.1.1)**：内核依托前沿科学逻辑推演，但所有小标题与结论必须先用直白通俗的日常汉语说透（如“干活的人藏起来了”“没给及格线和截止日期”），学术术语仅作括号标注，彻底消除阅读门槛。
 
 - **语用预设反推 (Pragmatic Presupposition & Speech Acts)**：通过否定测试锁定未证前提，区分表面断言与实际指令/免责，彻底消除“画饼”“制造焦虑”等主观心理猜测。
 - **道义逻辑权责分析 (Deontic Logic Obligation-Permission Audit)**：精确识别文本中谁增加了刚性义务 $O(p)$、谁保留了单方面自由裁量权 $P(p)$，还原博弈筛选机制。
